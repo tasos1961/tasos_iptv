@@ -201,6 +201,16 @@ if (name.toLowerCase().includes("rtl")) {
     setStatus("RTL im neuen Tab geöffnet");
     return;
 }
+
+if (name.toLowerCase().includes("moviedome")) {
+    resetPlayerArea();
+    stopVideo();
+    window.open("https://tvivu.com/watch/moviedome-de", "_blank");
+    setStatus("Moviedome im neuen Tab geöffnet");
+    return;
+}
+
+    
 if (name.toLowerCase().includes("ard plus crimi")) {
     resetPlayerArea();
     stopVideo();
